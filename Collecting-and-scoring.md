@@ -1,6 +1,6 @@
 Before going into collecting document postings and scoring, here are some definitions:
 
-##Term
+##[Term](https://github.com/kreeben/resin/blob/master/src/Resin/IO/Term.cs)
 
 A term is something that identifies a word and a field.
 
@@ -8,21 +8,29 @@ Here's a term:
 
 `title:rambo`
 
-##QueryTerm
+##[QueryTerm](https://github.com/kreeben/resin/blob/master/src/Resin/Querying/QueryTerm.cs)
 
 A query term is something that first of all identifies a term but also whether the results of the query should be concatenated, joined, intersected or unioned with the result of a parent or child query, i.e. whether the query is Fuzzy, Prefix, Exact and if it represents an And, Or or Not.
 
-##Query
+##[Query](https://github.com/kreeben/resin/blob/master/src/Resin/Querying/QueryContext.cs)
 
-A query represents a query term and any child queries it might have.
+A query is a tree of query terms.
 
 This query will be parsed into one root query ("title:first") with one child query ("title:blood"):
 
 `title:first blood`
 
+##Lexicon
+
+A set of all terms known to the system.
+
+##Posting
+
+The number of times a term exists in a document.
+
 ##Collecting
 
-At indexing time, Resin creates a character trie for each field in the lexicon and store them on the file system. A [Collector](https://github.com/kreeben/resin/blob/master/src/Resin/Collector.cs) performs a scan against those trie files, one sweap for each query term, fetches postings for each term that was found, which can be more than one in the case of a prefix or fuzzy scan, scores each posting and then reduces the query, which is a tree, into one node, joining the results of the child nodes based on their query term configuration.
+At indexing time, Resin creates a character trie for each field in the lexicon. The trees are stored as individual files on the file system. A [Collector](https://github.com/kreeben/resin/blob/master/src/Resin/Collector.cs) performs a scan against them, one sweap for each query term, then fetches [postings](https://en.wikipedia.org/wiki/Inverted_index) for each term that was found, which can be more than one in the case of a prefix or fuzzy scan, scores each posting and then reduces the query tree into one node, joining the results of the child nodes based on their query term configuration.
 
 ##Scoring
 
