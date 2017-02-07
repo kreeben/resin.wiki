@@ -1,3 +1,5 @@
+If you have used Lucene (Java or .Net) Resin's API and query language will be familiar, identical at times. If you have not then read the following short introduction and learn how to write to and read from a Resin index.
+ 
 ##Say you have a bunch of documents (here's one):
 
 	{
