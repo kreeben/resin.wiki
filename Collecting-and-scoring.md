@@ -14,7 +14,7 @@ A query term is something that first of all identifies a term but also whether t
 
 A query is a tree of query terms.
 
-This query will be parsed into one root query ("title:first") with one child query ("title:blood"):
+This query will be parsed into one root query term ("title:first") and one child term ("title:blood"):
 
 `title:first blood`
 
