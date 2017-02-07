@@ -1,5 +1,3 @@
-Before going into collecting document postings and scoring, here are some definitions:
-
 ##[Term](https://github.com/kreeben/resin/blob/master/src/Resin/IO/Term.cs)
 
 A term is something that identifies a word and a field.
