@@ -1,3 +1,1 @@
-Hi Resin lover. We keep our documentation here. Go ahead and have a look around.
-
-Kisses and hugs.
+Information retrieval is a process divided into two: indexing and querying. Read about those two processes in this wiki.
