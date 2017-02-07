@@ -11,9 +11,7 @@ If you have used Lucene (Java or .Net) Resin's API and query language will be fa
 
 A document is essentially a Dictionary<string, string> with one mandatory key: "_id".
 
-Fields that starts with "_" (underscore) will not be [analyzed](#analyze).
-
-All fields will be stored. 
+Fields with names that start with "_" (underscore) will not be [analyzed](#analyze).
 
 ##Add them to a Resin index
 
