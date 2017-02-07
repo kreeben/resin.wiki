@@ -14,6 +14,10 @@ A query term is something that first of all identifies a term but also whether t
 
 A query is a tree of query terms.
 
+##[QueryParser](https://github.com/kreeben/resin/blob/master/src/Resin/Querying/QueryParser.cs)
+
+Creates a query tree from a string representation. 
+
 This query will be parsed into one root query term ("title:first") and one child term ("title:blood"):
 
 `title:first blood`
