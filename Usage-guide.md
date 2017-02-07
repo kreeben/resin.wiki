@@ -85,10 +85,10 @@ All fields will be stored.
 ##Text analysis
 <a name="analyze" id="analyze"></a>
 
-A document has one or more fields. Fields have string names, such as the mandatory "_id" field and they have string content.
+A document contains one or more fields. Fields have string names, such as the mandatory "_id" field and they have string content.
 
-Before Resin can index information contained within a set of documents it needs to analyze them and tokenize each field into their smallest part, a term (i.e. a word plus a field).
+Before Resin can index information contained within a set of documents it needs to analyze them and tokenize the content of each field into their smallest part, a term (i.e. a word plus a field).
 
-Fields with names that starts with "_" (underscore) are not analyzed.
+Fields with names that start with "_" (underscore) are not analyzed.
 
-Analyzed fields can be be part of a prefix or fuzzy query statement. Unanalyzed fields can only be part of exact statements.
+Analyzed fields can be part of a prefix or fuzzy query statement. Unanalyzed fields can only be part of exact statements.
