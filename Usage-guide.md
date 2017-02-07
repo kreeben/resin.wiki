@@ -1,4 +1,4 @@
-##Here's a document
+##Say you have a bunch of documents (here's one):
 
 	{
 		"_id": "Q1",
@@ -7,28 +7,26 @@
 		"aliases": "cosmos The Universe existence space outerspace"
 	}
 
-Fields prefixed with `_` are not analyzed. The `_id` field is mandatory.  
+A document is essentially a Dictionary<string, string> with one mandatory key: "_id".
 
-##Here's a huge number of documents
-	
-	var docs = GetHugeNumberOfDocs();
+Fields that starts with "_" (underscore) will not be [analyzed](#analyze).
+
+All fields will be stored. 
 
 ##Add them to a Resin index
 
+	var docs = GetWikipediaAsJson();
 	var dir = @"C:\Users\Yourname\Resin\wikipedia";
 	using (var writer = new IndexWriter(dir, new Analyzer()))
 	{
-		foreach (var doc in docs)
-		{
-			writer.Write(doc);
-		}
+		writer.Write(docs);
 	}
 
-##Query that index (matching the whole term)
+##Query the index
 <a name="inproc" id="inproc"></a>
 
 	var searcher = new Searcher(dir);
-	var result = searcher.Search("label:universe");
+	var result = searcher.Search("description:matter or energy");
 
 <a name="jquery" id="jquery"></a>
 ###JQuery (if you have [Sir](https://github.com/kreeben/sir) running on http://localhost:1234)
@@ -79,7 +77,7 @@ Fields prefixed with `_` are not analyzed. The `_id` field is mandatory.
 
 ####Only one
 
-	var result = searcher.Search("_id:Q1");
+	var result = searcher.Search("_id:Q1", 0, 1);
 	var doc = result.Docs.First();
 
 ####All fields queryable, whole document returned
@@ -88,3 +86,14 @@ Fields prefixed with `_` are not analyzed. The `_id` field is mandatory.
 	var result = searcher.Search("_id:Q1");
 	var doc = result.Docs.First();
 	Console.WriteLine(doc.Fields["aliases"]);
+
+##Text analysis
+<a name="analyze" id="analyze"></a>
+
+A document has one or more fields. Fields have string names, such as the mandatory "_id" field.
+
+Before Resin can index information contained within a set of documents it needs to analyze them and tokenize each field into their smallest part, a term (i.e. a word plus a field).
+
+Fields with names that starts with "_" (underscore) are not analyzed.
+
+Analyzed fields can be be part of a prefix or fuzzy statement. Unanalyzed fields can only be part of exact matches.
