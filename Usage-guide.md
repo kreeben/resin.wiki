@@ -96,4 +96,4 @@ Before Resin can index information contained within a set of documents it needs 
 
 Fields with names that starts with "_" (underscore) are not analyzed.
 
-Analyzed fields can be be part of a prefix or fuzzy statement. Unanalyzed fields can only be part of exact matches.
+Analyzed fields can be be part of a prefix or fuzzy query statement. Unanalyzed fields can only be part of exact statements.
