@@ -82,13 +82,6 @@ All fields will be stored.
 	var result = searcher.Search("_id:Q1", 0, 1);
 	var doc = result.Docs.First();
 
-####All fields queryable, whole document returned
-
-	// Find document "Q1" and print "cosmos The Universe existence space outerspace"
-	var result = searcher.Search("_id:Q1");
-	var doc = result.Docs.First();
-	Console.WriteLine(doc.Fields["aliases"]);
-
 ##Text analysis
 <a name="analyze" id="analyze"></a>
 
