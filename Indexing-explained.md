@@ -1,6 +1,6 @@
 [Querying](https://github.com/kreeben/resin/wiki/Querying-explained) is a process mostly centered around scanning file based character tries. Indexing is very much centered around creating those files.
 
-##Pipeline
+##Indexing pipeline
 
 It goes:
 
