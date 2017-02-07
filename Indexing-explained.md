@@ -12,10 +12,10 @@ It goes:
 
 ##Indexing produces 3 types of files (plus an *.ix file)
 
-*.doc contains documents in the shape they were in before analysis
+***.doc** contains documents in the shape they were in before analysis
 
-*.pos contains postings
+***.pos** contains postings
 
-*.tri contains character trie nodes
+***.tri** contains character trie nodes
 
-*.ix contains document count by field
+***.ix** contains document count by field
