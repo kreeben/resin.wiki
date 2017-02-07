@@ -90,7 +90,7 @@ All fields will be stored.
 ##Text analysis
 <a name="analyze" id="analyze"></a>
 
-A document has one or more fields. Fields have string names, such as the mandatory "_id" field.
+A document has one or more fields. Fields have string names, such as the mandatory "_id" field and they have string content.
 
 Before Resin can index information contained within a set of documents it needs to analyze them and tokenize each field into their smallest part, a term (i.e. a word plus a field).
 
