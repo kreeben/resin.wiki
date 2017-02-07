@@ -24,7 +24,7 @@ This query will be parsed into one root query ("title:first") with one child que
 
 A set of all terms known to the system.
 
-##Posting
+##[Posting](https://github.com/kreeben/resin/blob/master/src/Resin/IO/DocumentPosting.cs)
 
 The number of times a term exists in a document.
 
