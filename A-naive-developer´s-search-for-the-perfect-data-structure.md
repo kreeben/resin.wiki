@@ -52,7 +52,7 @@ I felt like a champ right up until the 1M document mark. Exact scans were in Luc
 
 Learn [how](https://github.com/kreeben/resin/commit/e8c6a1d4ef13323b49c3ce43354e27e320ac5c95) I took that number down to 1 second.
 
-Please join the Resin project if you found any of this interesting. I might need help breaking the 1-second barrier. Then there's the Lucene-barrier. They're at 0.7 seconds. I might need some help breaking that too. Then there's the Google-barrier, the whole "how do you respond as fast as a DNS to a problem that is orders or magnitude more complex than resolving an IP address" problem. I love those problems.
+Please join the Resin project if you found any of this interesting. I might need help breaking the 1-second barrier. Then there's the Lucene-barrier. They're at 0.7 seconds. I might need some help breaking that too. Then there's the Google-barrier, the whole "how do you respond as fast as a DNS to the problem of information retrieval that is orders of magnitude more complex compared to what a DNS solves (resolving IP addresses)" problem. I love those problems. Give me one of those. Before I die.
 
 In order to find a path you need to walk the path. I'm like that. The only way to learn for me is to do.
 
