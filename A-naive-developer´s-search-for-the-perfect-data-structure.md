@@ -1,14 +1,12 @@
-I am not a young developer but I am naive. I'm only 17 years into my career but I started late. I had to first try to be a student of sociology, psychology, medicine and life before realizing I could become a programmer. Here's a story about when I built an information retrieval system and found out about features of linked lists.
+I am not a young developer but I am naive. I'm only 17 years into my career but I started late. I had to first try to be a student of sociology, psychology, medicine and life before realizing I could become a programmer. Here's a story about when I built an [information retrieval](https://en.wikipedia.org/wiki/Information_retrieval) system and found out about features of [linked lists](https://en.wikipedia.org/wiki/Linked_list).
 
 ##Creating a Lucene clone
 
-When I was prototyping Resin, a Lucene clone, to be able to look up if a term belonged to a document I started out with dictionaries and further on began working with tries where references to each node's children were kept in dictionaries. The trie data structure was a revelation to me and it´s fit into the IR problem domain was clearly stated on Wikipedia. This gave me confidence I was on the right path.
+When I was prototyping Resin, a [Lucene](https://lucene.apache.org/) clone, to be able to look up if a term belonged to a document I started out with dictionaries and further on began working with [tries](https://en.wikipedia.org/wiki/Trie) where references to each node's children were kept in dictionaries. The trie data structure was a revelation to me and it´s fit into the IR problem domain was clearly stated on Wikipedia. This gave me confidence I was on the right path.
 
 My dictionary-based implementation was screamingly fast. I was surprised no one had designed such a trie before. I had read about linked list implementations of tries. With a dictionary-based trie there was no need to traverse all of a node's children in order to find a path, but with a linked list implementation there was. I thought I had a winner. My reasoning was off I later realised. 
 
-I posted my trie implementation on the stackexchange code review site. They gave me pointers and said mostly good things. I got anxious, finished up an almost MVP and started asking for code reviews. Oren Eini and Scott Hanselman were contacted. Scott told me he'd have a read-through of the code at some point, and gave me a star on Github. Because of that star, my repo went to the C# top 10 list of highest risers. It was me, Nancy, Asp.Net MVC and some other ones. Thank's Scott :)
-
-I should have taken a screen shot of that top 10 list, but I really though I was on my way to fame and this was only the beginning. 
+I posted my trie implementation on the Stackexchange code review site. They gave me pointers and said mostly good things. I got anxious, finished up an almost MVP and started asking for code reviews. [Oren Eini](https://ayende.com/blog) and [Scott Hanselman](http://www.hanselman.com/) were contacted. Scott told me he'd have a read-through of the code at some point, and gave me a star on Github. Because of that star, my repo went to the C# top 10 list of highest risers. It was me, Nancy, Asp.Net MVC and some other ones. Thank's Scott :) I should have taken a screen shot of that top 10 list, but I really though I was on my way to fame and this was only the beginning. 
 
 Oren also responded, telling me that (1) I am not solving the right problem, (2) that a dictionary is not the data structure I should be looking into but that (3) I should continue improving because the whole thing doesn't look completly like a pile of turds. It's got promise. That's kind of what he meant, I think.
 
@@ -52,7 +50,7 @@ I felt like a champ right up until the 1M document mark. Exact scans were in Luc
 
 ##The Google-barrier
 
-Learn how I took that number down to 1 second.
+Learn [how](https://github.com/kreeben/resin/commit/e8c6a1d4ef13323b49c3ce43354e27e320ac5c95) I took that number down to 1 second.
 
 Please join the Resin project if you found any of this interesting. I might need help breaking the 1-second barrier. Then there's the Lucene-barrier. They're at 0.7 seconds. I might need some help breaking that too. Then there's the Google-barrier.
 
