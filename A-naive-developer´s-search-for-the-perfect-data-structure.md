@@ -8,7 +8,7 @@ My dictionary-based implementation was screamingly fast. I was surprised no one 
 
 I posted my trie implementation on the Stackexchange code review site. They gave me pointers and said mostly good things. I got anxious, finished up an almost MVP and started asking for code reviews. I contacted [Oren Eini](https://ayende.com/blog) and [Scott Hanselman](http://www.hanselman.com/). I told Scott how I loved [Hanselminutes](http://hanselminutes.com/). Scott told me he'd have a read-through of the code at some point, and gave me a star on Github. Because of that star, my repo went to the C# top 10 list of highest risers. It was me, Nancy, Asp.Net MVC and some other ones. Thank's Scott :) I should have taken a screen shot of that top 10 list, but I really though I was on my way to fame and this was only the beginning. 
 
-Oren also responded, telling me that (1) I am not solving the right problem, (2) that a dictionary is not the data structure I should be looking into but that (3) I should continue improving because the whole thing doesn't look completly like a pile of turds. It's got promise. That's kind of what he meant, I think.
+Oren also responded, telling me that (1) I am not solving the right problem, (2) that a dictionary is not the data structure I should be looking into but that (3) I should continue improving because the whole thing doesn't look completly like a pile of turds. It's got promise. That's kind of what he meant, I hope.
 
 ##The trie
 
