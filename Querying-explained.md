@@ -1,4 +1,5 @@
 ##[Term](https://github.com/kreeben/resin/blob/master/src/Resin/IO/Term.cs)
+<a name="term" id="term"></a>
 
 A term is something that identifies a word and a field.
 
@@ -27,6 +28,7 @@ This query will be parsed into one root query term ("title:first") and one child
 A set of all terms known to the system.
 
 ##[Posting](https://github.com/kreeben/resin/blob/master/src/Resin/IO/DocumentPosting.cs)
+<a name="posting" id="posting"></a>
 
 The number of times a term exists in a document.
 
