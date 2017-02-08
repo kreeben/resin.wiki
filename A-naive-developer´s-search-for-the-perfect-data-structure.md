@@ -4,7 +4,7 @@ I am not a young developer but I am naive. I'm only 17 years into my career but 
 
 ##Creating a Lucene clone
 
-When I was prototyping Resin, a Lucene clone, to be able to look up if a term belonged to a document I worked first with dictionaries and further on with tries where references to each node's children were kept in dictionaries. The trie data structure was a revelation to me and it´s fit into the IR problem domain was clearly stated on Wikipedia. This gave me confidence.
+When I was prototyping Resin, a Lucene clone, to be able to look up if a term belonged to a document I started out with dictionaries and further on began working with tries where references to each node's children were kept in dictionaries. The trie data structure was a revelation to me and it´s fit into the IR problem domain was clearly stated on Wikipedia. This gave me confidence I was on the right path.
 
 My dictionary-based implementation was screamingly fast. I was surprised no one had designed such a trie before. I had read about linked list implementations of tries. With a dictionary-based trie there was no need to traverse all of a node's children in order to find a path, but with a linked list implementation there was. I thought I had a winner. My reasoning was off I later realised. 
 
