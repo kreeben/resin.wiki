@@ -6,7 +6,7 @@ When I was prototyping Resin, a Lucene clone, to be able to look up if a term be
 
 My dictionary-based implementation was screamingly fast. I was surprised no one had designed such a trie before. I had read about linked list implementations of tries. With a dictionary-based trie there was no need to traverse all of a node's children in order to find a path, but with a linked list implementation there was. I thought I had a winner. My reasoning was off I later realised. 
 
-I posted my trie implementation on the stackexchange code review site. They gave me pointers and said mostly good things. I got anxious, finished up an almost MVP and started asking for code reviews. Oren Eini and Scott Hanselman were contacted. Scott told me he'd have a read-through of the code at some point, and gave me a star on Github. Because of that star, my repo went to the C# top 10 list of highest risers. It was me, Nancy, Asp.Net MVC and them some. Thank's Scott :)
+I posted my trie implementation on the stackexchange code review site. They gave me pointers and said mostly good things. I got anxious, finished up an almost MVP and started asking for code reviews. Oren Eini and Scott Hanselman were contacted. Scott told me he'd have a read-through of the code at some point, and gave me a star on Github. Because of that star, my repo went to the C# top 10 list of highest risers. It was me, Nancy, Asp.Net MVC and then some. Thank's Scott :)
 
 I should have taken a screen shot of that top 10 list, but I really though I was on my way to fame and this was only the beginning. 
 
