@@ -1,4 +1,4 @@
-I am not a young developer but I am naive. I'm only 17 years into my career but I started late. I had to first try to be a student of sociology, psychology, medicine and life before realizing I could become a programmer. Here's a story about when I built an information retrieval system and found out about linked lists.
+I am not a young developer but I am naive. I'm only 17 years into my career but I started late. I had to first try to be a student of sociology, psychology, medicine and life before realizing I could become a programmer. Here's a story about when I built an information retrieval system and found out about features of linked lists.
 
 ##Creating a Lucene clone
 
