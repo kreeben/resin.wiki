@@ -56,4 +56,6 @@ Learn how I took that number down to 1 second.
 
 Please join the Resin project if you found any of this interesting. I might need help breaking the 1-second barrier. Then there's the Lucene-barrier. They're at 0.7 seconds. I might need some help breaking that too. Then there's the Google-barrier.
 
+In order to find a path you need to walk the path. I'm like that. The only way to learn for me is to do.
+
 Cheers!
