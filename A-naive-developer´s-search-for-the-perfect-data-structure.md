@@ -38,7 +38,7 @@ I had the Trie Wikipedia page open for weeks. I read it years ago. Now it made m
 
 I did not want to learn the Knuth manouvre. I think I know the other one. I saved a guy from choking once. Seriously. We were playing poker. He choked on a piece of candy. He pointed to his throat. I did the manouver thing. First time I did it. Things worked out fine.
 
-Instead I thought about how similar a linked list is to a binary tree. Then, after a while, I started thinking about how exactly identical they are. Precisely the same, in fact. To traverse them you would use the same kind of moves, same algorithms.
+Instead I thought about how similar a linked list is to a binary tree. Then, after a while, I started thinking about how exactly identical they are. Precisely the same, in facto. To traverse them you would use the same kind of moves, same algorithms.
 
 ##The doubly-chained tree
 
