@@ -6,7 +6,7 @@ When I was prototyping Resin, a [Lucene](https://lucene.apache.org/) clone, to b
 
 My dictionary-based implementation was screamingly fast. I was surprised no one had designed such a trie before. I had read about linked list implementations of tries. With a dictionary-based trie there was no need to traverse all of a node's children in order to find a path, but with a linked list implementation there was. I thought I had a winner. My reasoning was off I later realised. 
 
-I posted my trie implementation on the Stackexchange code review site. They gave me pointers and said mostly good things. I got anxious, finished up an almost MVP and started asking for code reviews. [Oren Eini](https://ayende.com/blog) and [Scott Hanselman](http://www.hanselman.com/) were contacted. Scott told me he'd have a read-through of the code at some point, and gave me a star on Github. Because of that star, my repo went to the C# top 10 list of highest risers. It was me, Nancy, Asp.Net MVC and some other ones. Thank's Scott :) I should have taken a screen shot of that top 10 list, but I really though I was on my way to fame and this was only the beginning. 
+I posted my trie implementation on the Stackexchange code review site. They gave me pointers and said mostly good things. I got anxious, finished up an almost MVP and started asking for code reviews. I contacted [Oren Eini](https://ayende.com/blog) and [Scott Hanselman](http://www.hanselman.com/). I told Scott how I loved [Hanselminutes](http://hanselminutes.com/). Scott told me he'd have a read-through of the code at some point, and gave me a star on Github. Because of that star, my repo went to the C# top 10 list of highest risers. It was me, Nancy, Asp.Net MVC and some other ones. Thank's Scott :) I should have taken a screen shot of that top 10 list, but I really though I was on my way to fame and this was only the beginning. 
 
 Oren also responded, telling me that (1) I am not solving the right problem, (2) that a dictionary is not the data structure I should be looking into but that (3) I should continue improving because the whole thing doesn't look completly like a pile of turds. It's got promise. That's kind of what he meant, I think.
 
@@ -52,7 +52,7 @@ I felt like a champ right up until the 1M document mark. Exact scans were in Luc
 
 Learn [how](https://github.com/kreeben/resin/commit/e8c6a1d4ef13323b49c3ce43354e27e320ac5c95) I took that number down to 1 second.
 
-Please join the Resin project if you found any of this interesting. I might need help breaking the 1-second barrier. Then there's the Lucene-barrier. They're at 0.7 seconds. I might need some help breaking that too. Then there's the Google-barrier.
+Please join the Resin project if you found any of this interesting. I might need help breaking the 1-second barrier. Then there's the Lucene-barrier. They're at 0.7 seconds. I might need some help breaking that too. Then there's the Google-barrier, the whole "how do you respond as fast as a DNS to a problem that is much more complex than resolving an IP address" problem. I love those problems.
 
 In order to find a path you need to walk the path. I'm like that. The only way to learn for me is to do.
 
