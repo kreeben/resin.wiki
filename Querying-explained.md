@@ -34,7 +34,7 @@ The number of times a term exists in a document.
 
 ##Collecting
 
-At [indexing](https://en.wikipedia.org/wiki/Inverted_index) time, Resin creates a character [trie](https://en.wikipedia.org/wiki/Trie) for each field in the lexicon. The trees are stored as individual files on the file system. A [Collector](https://github.com/kreeben/resin/blob/master/src/Resin/Collector.cs) performs a scan against them, one sweap for each query term, then fetches postings for each term that was found, which can be more than one per query term in the case of a prefix or fuzzy scan, scores each posting and, finally, reduces the query tree into a node, in the process reducing the results of the nodes into one result.
+At [indexing](https://en.wikipedia.org/wiki/Inverted_index) time, Resin creates character [tries](https://en.wikipedia.org/wiki/Trie) from the terms in the lexicon. The trees are stored as individual files on the file system. A [Collector](https://github.com/kreeben/resin/blob/master/src/Resin/Collector.cs) performs a scan against them, one sweap for each query term, then fetches postings for each term that was found, which can be more than one per query term in the case of a prefix or fuzzy scan, scores each posting and, finally, reduces the query tree into a node, in the process reducing the results of the nodes into one combined result.
 
 ##Scoring
 
