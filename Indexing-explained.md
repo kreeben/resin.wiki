@@ -4,8 +4,8 @@
 
 It goes:
 
-* [Analyze](https://github.com/kreeben/resin/wiki/Usage-guide#analyze) document to get [terms](https://github.com/kreeben/resin/wiki/Querying-explained#term)
-    * Tokenize
+* [Analyze](https://github.com/kreeben/resin/wiki/Usage-guide#analyze)
+    * Tokenize each field in each document
     * Build character tries out of tokens
     * Generate postings matrix (document postings by term)
 * Serialize to storage
