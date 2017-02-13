@@ -1,6 +1,6 @@
 If you have used Lucene (Java or .Net) Resin's API and query language will be familiar, identical at times. If you have not then read the following short introduction and learn how to write to and read from a Resin index.
  
-##Say you have a bunch of documents (here's one):
+##Suppose you have a large amount of documents with this strucure:
 
 	{
 		"_id": "Q1",
@@ -13,9 +13,13 @@ A document is essentially a Dictionary<string, string> with one mandatory key: "
 
 (Fields with names that start with "_" (underscore) will not be [analyzed](#analyze).)
 
-##Add them to a Resin index
+What you want to achive is to be able to calculate the relevance of a document based on a query composed of one or more terms.
 
-	var docs = GetWikipediaAsJson();
+You may also want to know what the unique terms are in a lexicon. 
+
+##Add the documents to a Resin index
+
+	var docs = GetWikipediaAsJson().Take(2000*1000);
 	var dir = @"C:\Users\Yourname\Resin\wikipedia";
 	using (var writer = new IndexWriter(dir, new Analyzer()))
 	{
