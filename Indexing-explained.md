@@ -4,11 +4,14 @@
 
 It goes:
 
-1. Store document on disk
-2. [Analyze](https://github.com/kreeben/resin/wiki/Usage-guide#analyze) document to get [terms](https://github.com/kreeben/resin/wiki/Querying-explained#term)
-3. Store [postings](https://github.com/kreeben/resin/wiki/Querying-explained#posting) (term count per document)
-4. Build character tries out of analyzed terms
-5. Store trees
+* [Analyze](https://github.com/kreeben/resin/wiki/Usage-guide#analyze) document to get [terms](https://github.com/kreeben/resin/wiki/Querying-explained#term)
+    * Tokenize
+    * Build character tries out of tokens
+    * Generate postings matrix (document postings by term)
+* Serialize to storage
+    * [postings](https://github.com/kreeben/resin/wiki/Querying-explained#posting) (i.e. term count per document)
+    * documents
+    * trees
 
 ##Indexing produces 3 types of files (plus an *.ix file)
 
