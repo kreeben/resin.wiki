@@ -19,9 +19,9 @@ What you want to achive is to be able to calculate the relevance of a document b
 
 	var docs = GetWikipediaAsJson().Take(2000*1000);
 	var dir = @"C:\Users\Yourname\Resin\wikipedia";
-	using (var writer = new IndexWriter(dir, new Analyzer()))
+	using (var write = new WriteOperation(dir, new Analyzer(), docs))
 	{
-		writer.Write(docs);
+		write.Execute();
 	}
 
 ##Query the index
@@ -56,6 +56,11 @@ What you want to achive is to be able to calculate the relevance of a document b
 ####Fuzzy
 
 	var result = searcher.Search("label:univerze~");
+
+####Fuzzy phrase
+
+	// Expands into ´+label:cosmic~ label:univerze~´
+	var result = searcher.Search("label:cosmic univerze~");
 
 ####And
 
