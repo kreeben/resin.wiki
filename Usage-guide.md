@@ -15,8 +15,6 @@ A document is essentially a Dictionary<string, string> with one mandatory key: "
 
 What you want to achive is to be able to calculate the relevance of a document based on a query composed of one or more terms.
 
-You may also want to know what the unique terms are in a lexicon. 
-
 ##Add the documents to a Resin index
 
 	var docs = GetWikipediaAsJson().Take(2000*1000);
