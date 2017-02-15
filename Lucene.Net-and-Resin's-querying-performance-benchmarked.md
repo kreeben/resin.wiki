@@ -19,7 +19,7 @@ The same file was used in [this](https://github.com/kreeben/resin/blob/master/sr
 
 The Lucene index took 6 minutes and 30 seconds to complete. Resin took 8 minutes and 30 seconds, 30% longer than Lucene which is basically telling us Lucene's writing performance is 30% higher than Resin's.
 
-Test 2: Fuzzy scan 
+##Test 2: Fuzzy scan 
 
 The [lucene test util](https://github.com/kreeben/resin.tools/blob/master/src/LuceneBenchmark/LuceneBenchmark/Program.cs) was again used, this time to perform a fuzzy phrase query: "label:make porn~".
 
