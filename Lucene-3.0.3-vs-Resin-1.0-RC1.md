@@ -44,7 +44,7 @@ Lucene 0.2928580 seconds
 #### Querying 2M documents for "label:good bad~" -p 0 -s 30, 8 cores, 16GB RAM
 
 Resin 0.1504272 seconds  
-Lucene 0.3562822 seconds
+Lucene 0.3262822 seconds
 
 ### How to reproduce this test
 
