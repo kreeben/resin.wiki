@@ -8,43 +8,43 @@ As test machine #1 I have used a twelve year old dual core Intel machine with SS
 
 As test machine #2 I have used a Dell Precision 5510 iCore7 machine with SSD and 16 GB RAM.
 
-## Resin has good indexing performance with small batches because data structures such as character tries and postings matrix, built up during indexing, fit in memory.
+### Resin has good indexing performance with small batches because data structures such as character tries and postings matrix, built up during indexing, fit in memory.
 
-### Indexing results, 2M documents, 2 cores, 8GB RAM
+#### Indexing results, 2M documents, 2 cores, 8GB RAM
 
 Resin 03:02:765 minutes (size: 541 MB)  
 Lucene 05:42:344 minutes (size: 346 MB)
 
-### Indexing results, 2M documents, 8 cores, 16GB RAM
+#### Indexing results, 2M documents, 8 cores, 16GB RAM
 
 Resin 01:12:885 minutes (size: 541 MB)  
 Lucene 05:30:664 minutes (size: 346 MB)
 
-## To be faster indexing large batches Resin needs a more memory-optimized postings matrix.
+### To be faster indexing large batches Resin needs a more memory-optimized postings matrix.
 
-### Indexing results, 10M documents, 2 cores, 8GB RAM
+#### Indexing results, 10M documents, 2 cores, 8GB RAM
 
 Resin 18:01:00 minutes (size: 1320 MB)  
 Lucene 13:22:94 minutes (size: 972 MB)
 
-### Querying 10M documents for "label:good bad~" -p 0 -s 30, 2 cores, 8GB RAM
+#### Querying 10M documents for "label:good bad~" -p 0 -s 30, 2 cores, 8GB RAM
 
 Resin 0.2113606 seconds  
 Lucene 0.3320628 seconds
 
-### Querying 10M documents for "label:good~ label:bad* +description:leon~" -p 0 -s 30, 2 cores, 8GB RAM
+#### Querying 10M documents for "label:good~ label:bad* +description:leon~" -p 0 -s 30, 2 cores, 8GB RAM
 
 Resin 0.2342924 seconds  
 Lucene 0.2928580 seconds
 
-## With eight cores Resin outperforms Lucene with twice the querying speed.
+### With eight cores Resin outperforms Lucene with twice the querying speed.
 
-### Querying 2M documents for "label:good bad~" -p 0 -s 30, 8 cores, 16GB RAM
+#### Querying 2M documents for "label:good bad~" -p 0 -s 30, 8 cores, 16GB RAM
 
 Resin 0.1504272 seconds  
 Lucene 0.3562822 seconds
 
-## How to reproduce this test
+### How to reproduce this test
 
 1. Get [Resin](https://github.com/kreeben/resin) from Github and build in Release mode.
 2. Get [Resin.Tools](https://github.com/kreeben/resin.tools) from Github and build in Release mode.
