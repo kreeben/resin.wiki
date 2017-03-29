@@ -2,9 +2,11 @@
 
 To demonstrate some of the strengths and uncover the current weaknesses of [Resin v1.0 RC1](https://github.com/kreeben/resin/releases/tag/v1.0rc1) I'm comparing its indexing and querying performance with the market leader on the .net platform, [Lucene.Net v3.0.3](https://lucenenet.apache.org/).
 
-As test data I have used an English Wikipedia JSON dump. I measured the indexing time when creating an index of 2M documents and then again when I indexed all of them, which is ~10M documents. I store and analyze all field except the "_id" field.
+As test data I have used an English Wikipedia JSON dump. I measured the indexing time when creating an index of 2M documents and then again when I indexed all of them, which is ~10M documents. I store and analyze all fields except the "id" field which is only stored.
 
-As test machine #1 I have used a twelve year old dual core Intel machine with SSDs and 8GB RAM. Resin should suffer in such a hosting environment, since it tries to do things in parallel to a high extent, both when indexing and when responding to queries. Lucene and Resin both should love SSDs because tree traversing and lookups are mostly done from disk.
+As test machine #1 I have used a twelve year old dual core Intel machine with SSDs and 8GB RAM. 
+
+Resin should suffer in such a hosting environment, since it tries to do things in parallel to the highest of extents, both when indexing and when responding to queries. Lucene and Resin both love SSDs because tree traversing and lookups are done from disk, not memory.
 
 As test machine #2 I have used a Dell Precision 5510 iCore7 machine with SSD and 16 GB RAM.
 
