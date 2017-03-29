@@ -1,4 +1,4 @@
-## This is a benchmark and an introduction to the Resin CLI.
+## This is an indexing and querying benchmark and an introduction to the Resin CLI.
 
 To demonstrate some of the strengths and uncover the current weaknesses of [Resin v1.0 RC1](https://github.com/kreeben/resin/releases/tag/v1.0rc1) I'm comparing its indexing and querying performance with the market leader on the .net platform, [Lucene.Net v3.0.3](https://lucenenet.apache.org/).
 
@@ -20,7 +20,7 @@ Lucene 05:42:344 minutes (size: 346 MB)
 Resin 01:12:885 minutes (size: 541MB)  
 Lucene 05:30:664 minutes (size: 346 MB)
 
-## To be faster at large batches, Resin needs a more memory-optimized data structure for a postings matrix.
+## To be faster indexing large batches, Resin needs a more memory-optimized data structure for a postings matrix.
 
 ### Indexing results, 10M documents, 2 cores
 
