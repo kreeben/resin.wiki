@@ -1,4 +1,4 @@
-## An indexing and querying benchmark and an introduction to the Resin CLI.
+## An indexing and querying benchmark
 
 To demonstrate some of the strengths and uncover the current weaknesses of [Resin v1.0 RC1](https://github.com/kreeben/resin/releases/tag/v1.0rc1) I'm comparing its indexing and querying performance with the market leader on the .net platform, [Lucene.Net v3.0.3](https://lucenenet.apache.org/).
 
@@ -49,6 +49,7 @@ Resin 0.1504272 seconds
 Lucene 0.3262822 seconds
 
 ### How to reproduce this test
+#### An introduction to the Resin CLI
 
 1. Get [Resin](https://github.com/kreeben/resin) from Github and build in Release mode.
 2. Get [Resin.Tools](https://github.com/kreeben/resin.tools) from Github and build in Release mode.
