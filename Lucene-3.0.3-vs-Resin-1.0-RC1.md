@@ -10,7 +10,7 @@ Resin should suffer in such a hosting environment, since it tries to do things i
 
 As test machine #2 I have used a Dell Precision 5510 iCore7 machine with SSD and 16 GB RAM.
 
-### Resin has good indexing performance with small batches because data structures such as character tries and postings matrix, built up during indexing, fit in memory.
+### Resin has good indexing performance with mid-sized batches when data structures such as character tries and postings matrix, built up during indexing, fit in memory.
 
 #### Indexing results, 2M documents, 2 cores, 8GB RAM
 
