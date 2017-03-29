@@ -27,6 +27,8 @@ Lucene 05:30:664 minutes (size: 346 MB)
 Resin 18:01:00 minutes (size: 1320 MB)  
 Lucene 13:22:94 minutes (size: 972 MB)
 
+### Resin's fuzzy, prefix and exact matches are fast
+
 #### Querying 10M documents for "label:good bad~" -p 0 -s 30, 2 cores, 8GB RAM
 
 Resin 0.2113606 seconds  
