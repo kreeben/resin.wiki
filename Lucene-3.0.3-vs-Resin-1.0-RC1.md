@@ -51,7 +51,7 @@ Lucene 0.3262822 seconds
 ### How to reproduce this test
 #### An introduction to the Resin CLI
 
-1. Get [Resin](https://github.com/kreeben/resin) (includes Rein lib and CLI) from Github and build in Release mode.
+1. Get [Resin](https://github.com/kreeben/resin) (includes Resin lib and CLI) from Github and build in Release mode.
 2. Get [Resin.Tools](https://github.com/kreeben/resin.tools) (includes Wikipedia JSON parsing and benchmarking tools) from Github and build in Release mode.
 3. Download a [Wikipedia JSON dump](https://www.wikidata.org/wiki/Wikidata:Database_download).
 4. Transform the wikipedia file into something Resin can read, which is an array of Dictionary<string, string> (documents) serialized into JSON.
