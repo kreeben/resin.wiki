@@ -6,44 +6,42 @@ As test data I have used an English Wikipedia JSON dump. I measured the indexing
 
 As test machine #1 I have used a twelve year old dual core Intel machine with SSDs and 8GB RAM. 
 
-Resin should suffer in such a hosting environment, since it tries to do things in parallel to the highest of extents, both when indexing and when responding to queries. Lucene and Resin both love SSDs because tree traversing and lookups are done from disk, not memory.
-
 As test machine #2 I have used a Dell Precision 5510 iCore7 machine with SSD and 16 GB RAM.
 
 ### Resin has good indexing performance with mid-sized batches when data structures such as character tries and postings matrix, built up during indexing, fit in memory.
 
-#### Indexing results, 2M documents, 2 cores, 8GB RAM
+#### Indexing results, 2M documents, machine #1
 
 Resin 03:02:765 minutes (size: 541 MB)  
 Lucene 05:42:344 minutes (size: 346 MB)
 
-#### Indexing results, 2M documents, 8 cores, 16GB RAM
+#### Indexing results, 2M documents, machine #2
 
 Resin 01:12:885 minutes (size: 541 MB)  
 Lucene 05:30:664 minutes (size: 346 MB)
 
 ### To be faster indexing larger batches Resin needs a more memory-optimized postings matrix.
 
-#### Indexing results, 10M documents, 2 cores, 8GB RAM
+#### Indexing results, 10M documents, machine #1
 
 Resin 18:01:00 minutes (size: 1320 MB)  
 Lucene 13:22:94 minutes (size: 972 MB)
 
 ### Resin's fuzzy, prefix and exact matches are fast
 
-#### Querying 10M documents for "label:good bad~" -p 0 -s 30, 2 cores, 8GB RAM
+#### Querying 10M documents for "label:good bad~" -p 0 -s 30, machine #1
 
 Resin 0.2113606 seconds  
 Lucene 0.3320628 seconds
 
-#### Querying 10M documents for "label:good~ label:bad* +description:leon~" -p 0 -s 30, 2 cores, 8GB RAM
+#### Querying 10M documents for "label:good~ label:bad* +description:leon~" -p 0 -s 30, machine #1
 
 Resin 0.2342924 seconds  
 Lucene 0.2928580 seconds
 
 ### With eight cores Resin outperforms Lucene with twice the querying speed.
 
-#### Querying 2M documents for "label:good bad~" -p 0 -s 30, 8 cores, 16GB RAM
+#### Querying 2M documents for "label:good bad~" -p 0 -s 30, machine #2
 
 Resin 0.1504272 seconds  
 Lucene 0.3262822 seconds
