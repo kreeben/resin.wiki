@@ -16,7 +16,7 @@ Well, that's proposterous, there were never a neanderthal with math-skills you m
 
 When the first neanderthal baby with math skills came into this world she soon transformed the community into a new order with a new God, logic, in its center. 
 
-The first new concept introduced would be numbers. Math-baby would play a game of two-sticks with her older brother, Illogical Jerry. Today he brings tree sticks to the court yard.
+The first new concept introduced would be numbers. Math-baby would play a game of two-sticks with her older brother, Illogical Jerry. Today he brings three sticks to the court yard.
 
 - "Why would you bring three sticks to a game of two-sticks?", Math-baby asks.
 - "Whats three?"
