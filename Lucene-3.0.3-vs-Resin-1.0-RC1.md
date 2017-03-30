@@ -82,4 +82,4 @@ In a command prompt:
 `cd [projects directory]\resin.tools\src\LuceneBenchmark\LuceneBenchmark\bin\Release`  
 `lbm.exe --query --dir d:\lucene\wikipedia -q "label:universe" -p 0 -s 10`
 
-*) The fix to the relatively slow indexing time when using large batches of documents is to use less memory while building up the postings database. One way to solve it is to start writing to a postings file immediately. My solution is to store the posting lists in the in-memory character trie which would make the memory-hungry Dictionary<Term, List<DocumentPosting>> redundant.
+*) The fix to the relatively slow indexing time when using large batches of documents is to use less memory while building up the postings database. One way to solve it is to start writing to a postings file immediately. My solution is to store the posting lists in the in-memory character trie which would make the memory-hungry Dictionary<Term, List\<DocumentPosting\>\> redundant.
