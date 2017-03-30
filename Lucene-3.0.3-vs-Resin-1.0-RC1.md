@@ -49,7 +49,6 @@ Resin 0.1504272 seconds
 Lucene 0.3262822 seconds
 
 ### How to reproduce this test
-#### An introduction to the Resin CLI
 
 1. Get [Resin](https://github.com/kreeben/resin) (includes Resin lib and CLI) from Github and build in Release mode.
 2. Get [Resin.Tools](https://github.com/kreeben/resin.tools) (includes Wikipedia JSON parsing and benchmarking tools) from Github and build in Release mode.
