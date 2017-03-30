@@ -10,7 +10,7 @@ As test machine #2 I have used a Dell Precision 5510 iCore7 machine with SSD and
 
 On machine #1 I read from one disk and wrote to another.
 
-### Resin has good indexing performance with mid-sized batches when data structures such as character tries and postings matrix, built up during indexing, fit in memory.
+***
 
 #### Indexing results, 2M documents, machine #1
 
@@ -22,14 +22,18 @@ Lucene 05:42:344 minutes (size: 346 MB)
 Resin 01:12:885 minutes (size: 541 MB)  
 Lucene 05:30:664 minutes (size: 346 MB)
 
-### To be faster at indexing larger batches Resin needs a more memory-optimized postings matrix. A fix will be included in RC2 *.
+##### Conclusion 1: Resin has good indexing performance with mid-sized batches when data structures such as character tries and postings matrix, built up during indexing, fit in memory.
+
+***
 
 #### Indexing results, 10M documents, machine #1
 
 Resin 18:01:00 minutes (size: 1320 MB)  
 Lucene 13:22:94 minutes (size: 972 MB)
 
-### Lucene's querying performance at version 3 is easily beaten.
+##### Conclusion 2: To be faster at indexing larger batches Resin needs a more memory-optimized postings matrix. A fix will be included in RC2 *.
+
+***
 
 #### Querying 10M documents for "label:good bad~" -p 0 -s 30, machine #1
 
@@ -41,12 +45,21 @@ Lucene 0.3320628 seconds
 Resin 0.2342924 seconds  
 Lucene 0.2928580 seconds
 
-### With eight cores Resin outperforms Lucene with twice the querying speed.
+##### Conclusion 3: Lucene's querying performance at version 3 is easily beaten.
+
+***
 
 #### Querying 2M documents for "label:good bad~" -p 0 -s 30, machine #2
 
 Resin 0.1504272 seconds  
 Lucene 0.3262822 seconds
+
+##### Conslusion 4: With eight cores Resin outperforms Lucene with twice the querying speed.
+
+***
+
+*) The fix to the 
+relatively slow indexing time when using large batches of documents is to use less memory while building up the postings database. One way to solve it is to start writing to a postings file immediately. My solution will be to store the posting lists in the in-memory character trie which would make the memory-hungry Dictionary<Term, List\<DocumentPosting\>\> redundant.
 
 ### How to reproduce this test
 
@@ -81,5 +94,3 @@ In a command prompt:
 
 `cd [projects directory]\resin.tools\src\LuceneBenchmark\LuceneBenchmark\bin\Release`  
 `lbm.exe --query --dir d:\lucene\wikipedia -q "label:universe" -p 0 -s 10`
-
-*) The fix to the relatively slow indexing time when using large batches of documents is to use less memory while building up the postings database. One way to solve it is to start writing to a postings file immediately. My solution is to store the posting lists in the in-memory character trie which would make the memory-hungry Dictionary<Term, List\<DocumentPosting\>\> redundant.
