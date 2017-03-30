@@ -59,7 +59,7 @@ Lucene 0.3262822 seconds
 ***
 
 *) The fix to the 
-relatively slow indexing time when using large batches of documents is to use less memory while building up the postings database. One way to solve it is to start writing to a postings file immediately. My solution will be to store the posting lists in the in-memory character trie which would make the memory-hungry Dictionary<Term, List\<DocumentPosting\>\> redundant.
+relatively slow indexing time when using large batches of documents is to use less memory while building up the postings database. One way to solve it is to start writing to a postings file immediately. My solution will be to store the posting lists for a short while in the in-memory character trie and get rid of the memory-hungry Dictionary<Term, List\<DocumentPosting\>\>.
 
 ### How to reproduce this test
 
