@@ -22,7 +22,7 @@ Lucene 05:42:344 minutes (size: 346 MB)
 Resin 01:12:885 minutes (size: 541 MB)  
 Lucene 05:30:664 minutes (size: 346 MB)
 
-### To be faster indexing larger batches Resin needs a more memory-optimized postings matrix.
+### To be faster at indexing larger batches Resin needs a more memory-optimized postings matrix. A fix will be included in RC2.
 
 #### Indexing results, 10M documents, machine #1
 
