@@ -22,7 +22,7 @@ Lucene 05:42:344 minutes (size: 346 MB)
 Resin 01:12:885 minutes (size: 541 MB)  
 Lucene 05:30:664 minutes (size: 346 MB)
 
-### To be faster at indexing larger batches Resin needs a more memory-optimized postings matrix. A fix will be included in RC2.
+### To be faster at indexing larger batches Resin needs a more memory-optimized postings matrix. A fix will be included in RC2 *.
 
 #### Indexing results, 10M documents, machine #1
 
@@ -81,3 +81,5 @@ In a command prompt:
 
 `cd [projects directory]\resin.tools\src\LuceneBenchmark\LuceneBenchmark\bin\Release`  
 `lbm.exe --query --dir d:\lucene\wikipedia -q "label:universe" -p 0 -s 10`
+
+*) The fix to the relatively slow indexing time when using large batches of documents is to use less memory while building up the postings database. One way to solve it is to start writing to a postings file immediately. My solution is to store the posting lists in the in-memory character trie which would make the memory-hungry Dictionary<Term, List<DocumentPosting>> redundant.
