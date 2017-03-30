@@ -8,6 +8,8 @@ As test machine #1 I have used a twelve year old dual core Intel machine with SS
 
 As test machine #2 I have used a Dell Precision 5510 iCore7 machine with SSD and 16 GB RAM.
 
+On machine #1 I read from one disk and wrote to another.
+
 ### Resin has good indexing performance with mid-sized batches when data structures such as character tries and postings matrix, built up during indexing, fit in memory.
 
 #### Indexing results, 2M documents, machine #1
