@@ -8,7 +8,7 @@ Instead of logic we care about how to make us, our cars, or our asses prettier, 
 
 We should be thinking: how can I represent this as a problem in vector space?
 
-## The game of two-sticks
+## A game of two-sticks
 
 Let me take you back to the time of neanderthals and even before the first neanderthal with a talent for math had been born.
 
