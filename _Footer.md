@@ -1,3 +1,3 @@
-PS. I'm [almost](https://github.com/kreeben/resin/graphs/contributors) [alone](https://github.com/kreeben/sir) in the Resin project. This tech shouldn't die if I do. Please join me in building a modern database. Pull-requests are encouraged. 
+PS. I [can use](https://github.com/kreeben/resin/graphs/contributors) [some help](https://github.com/kreeben/sir) on the Resin projects. This tech shouldn't die if I do. Please join me in building a modern database. Pull-requests are encouraged. 
 
-PPS. I also do talks. Educational or just humorous.
+PPS. I also do talks. Educational or just humorous. I'm really expensive though.
