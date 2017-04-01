@@ -27,4 +27,4 @@ It's time to start education folks' about the concept of vector space. Disguise 
 
 It's not for them though as much as it is for you. If you cannot explain it you simply do not understand it, and how do you validate that you can explain it if you do not try to transfer your knowledge, in a reduced but still trueholding form, to another person? Also, the knowledge-lift as a side-effect will come in handy once Terminator type species start roaming our streets. They will, I'm absolutely and positively sure and I'm not * crazy. You're crazy if you think they wont.  
   
-*) I cannot substantiate this at the moment because I am myself uncertain of its trueness.
+*) I cannot completely substantiate this at the moment because I am myself uncertain of its trueness.
