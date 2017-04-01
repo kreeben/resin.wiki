@@ -20,7 +20,7 @@ I want to build technology that give the power of Hadoop to those who do not mas
 
 Only time will tell if those are drunken words or a true mission. But one thing is for sure. I want that power and I'm not willing to learn Hadoop to gain it.
 
-Not that there is anything wrong with being a fan of Hadoop. Not saying that. I'm not a fan though. To me, solving a complex problem by offering the theoretical possibility of solving it is pretty close to not solving it at all.
+Not that there is anything wrong with being a fan of Hadoop. Not saying that. I'm not a fan though. To me, solving a complex problem by offering only the theoretical possibility of solving it is pretty close to not solving it at all.
 
 ## AI winter
 Everybody is also building AI, but no [giant](https://techcrunch.com/2016/03/15/google-ai-beats-go-world-champion-again-to-complete-historic-4-1-series-victory/) [leaps](https://en.wikipedia.org/wiki/Word2vec) towards smarter machines have been taken in a while. I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny but also completely laughable. What we're inventing, folks', is a new species.
