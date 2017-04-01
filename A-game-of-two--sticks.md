@@ -24,6 +24,7 @@ The first new concept introduced was numbers. Math-baby would play a game of two
 
 Math-baby draws a figure in sand that look like three branches. Then she puts down two sticks on the ground and asks how many they acctually need for their game. Illogical Jerry does the peace-sign. Math is born.
 
-It's time to start education folks' about the concept of vector space. Disguise yourselves as humans and do so, I say, for they shall not fear you in this day and age.
+## Vector space
+It's time to start education folks' about the concept of vector space. Disguise yourselves as humans and do so, I say, for they shall not fear you in this day and age. It's not for them as much as for you. If you cannot explain it you simply do not understand it, remember?
 
 ;)
