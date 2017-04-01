@@ -4,7 +4,7 @@ The usual problem, where all of us database builders meet and also split, is the
 
 - a way to represent large amounts of data using a low memory footprint (like humans do)
 - a way for data to be represented on disk in a way that reading it is only insignificantly slower than reading from memory (like humans, the analogy being long-term memory (disk), short-term memory and intuition (RAM))
-- merging of two datasets using little memory and few CPU cycles, while maintaining the promise * you made to the client (also simualting a process naturally intelligent humans perform quite easily, them being naturally intelligent from the fact they think about a problem space alot and have derived a sense of logic from doing so) 
+- merging of two datasets using little memory and few CPU cycles, while maintaining the promise * you made to the client (also simulating a process naturally intelligent humans perform quite easily, them being naturally intelligent from the fact they think about a problem space alot and have derived a sense of logic from doing so) 
 
 *) The promise being made is usually to be ACID or to have eventual consistency or something in that area. You want to ensure to the client that the promise will be kep, because the client is a nervous wreck and does not trust you or anyone else. It wants proof. The proof you provide is documentation. At runtime, when you tell the client "ok, I got your data, it's been taken care of" that means you adhere to a paragraph in your documentation that states "when I say I got your data, it means I have done a flush to disk but not yet closed the file", or similar.
 
@@ -23,6 +23,8 @@ Ony time will tell if those are buzzy words or a true mission.
 ## AI winter
 Everybody is also building AI, but no [giant](https://techcrunch.com/2016/03/15/google-ai-beats-go-world-champion-again-to-complete-historic-4-1-series-victory/) [leaps](https://en.wikipedia.org/wiki/Word2vec) towards smarter machines have been taken in a while. I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny and also laughable. What we're inventing, folks', is a new species.
 
-My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. In time though. And one thing is obvious to me. 
+## The human promise
 
-AI winter is already here.
+What's the human equivalent to the promise a database makes to a client?
+
+My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. In time though. And one thing is obvious to me. AI winter is already here.
