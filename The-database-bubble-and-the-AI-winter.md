@@ -29,12 +29,6 @@ I will not talk about how mindless the AI buzzword has become, so many have done
 
 AI winter occur whenever we take a path that leads to a dead-end.
 
-## The human promise
-
-What's the human equivalent to the promise a database makes to a client?
-
-My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. But one thing is obvious to me. Since Google and Facebook have trouble distinguishing fake facts from facts, we haven't even solved information retrieval. 
-
-Maybe it's a buzzword already, if so forgive me, but that, people, is not strong AI. That's fake AI, ok? Fake! I would build such a strong AI. It would be beautiful, my AI. Shiny, a great AI.
+Since Google and Facebook have trouble distinguishing fake facts from facts, we haven't even solved information retrieval. Maybe it's a buzzword already, if so forgive me, but that, people, is not strong AI. That's fake AI, ok? Fake! I would build such a strong AI. It would be beautiful, my AI. Shiny, a great AI.
 
 Can you feel that breeze? AI winter is already here.
