@@ -31,4 +31,4 @@ Everybody is also building AI, but no [giant](https://techcrunch.com/2016/03/15/
 
 What's the human equivalent to the promise a database makes to a client?
 
-My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. In time though. And one thing is obvious to me. AI winter is already here.
+My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. But one thing is obvious to me. Since Google and Facebook have trouble distinguishing fake facts from facts, we haven't even solved information retrieval. Can you feel that breeze? AI winter is already here.
