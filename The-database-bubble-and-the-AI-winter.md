@@ -25,10 +25,16 @@ Only time will tell if those are drunken words or a true mission. But one thing 
 Not that there is anything wrong with being a fan of Hadoop. Not saying that. I'm not a fan though. To me, solving a complex problem by offering only the theoretical possibility of solving it is pretty close to not solving it at all. I want this shit solved Microsoft-style but I also need to be in-charge of things at their lowest level.
 
 ## AI winter
-Everybody is also building AI, but no [giant](https://techcrunch.com/2016/03/15/google-ai-beats-go-world-champion-again-to-complete-historic-4-1-series-victory/) [leaps](https://en.wikipedia.org/wiki/Word2vec) towards smarter machines have been taken in a while. I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny but also completely laughable. What we're inventing, folks', is a new species.
+I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny but also completely laughable. What we're inventing, folks', is a new species.
+
+AI winter occur whenever we take a path that leads to a dead-end.
 
 ## The human promise
 
 What's the human equivalent to the promise a database makes to a client?
 
-My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. But one thing is obvious to me. Since Google and Facebook have trouble distinguishing fake facts from facts, we haven't even solved information retrieval. Can you feel that breeze? AI winter is already here.
+My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. But one thing is obvious to me. Since Google and Facebook have trouble distinguishing fake facts from facts, we haven't even solved information retrieval. 
+
+Maybe it's a buzzword already, if so forgive me, but that, people, is not strong AI. That's fake AI, ok? Fake! I would build such a strong AI. It would be beautiful, my AI. Shiny, a great AI.
+
+Can you feel that breeze? AI winter is already here.
