@@ -12,7 +12,7 @@ We should be thinking: how can I represent this as a problem in vector space?
 
 Let me take you back to the time of neanderthals and even before the first neanderthal with a talent for math had been born.
 
-Well, that's proposterous, there were never a neanderthal with math-skills you might think to yourself but I find it much more believable that there were in fact a couple, with mean math-skills and the reason the people of today are not descendants of neanderthals is because they were hunted down and killed, by humans who did not hate math but instead feared those who grasped or even mastered it.
+Well, that's proposterous, there were never a neanderthal with math-skills you might think to yourself but I find it much more believable that there were in fact a couple, with mean math-skills and the reason the people of today are not descendants of neanderthals is because they were hunted down and killed, by humans who did not hate math but instead feared those who grasped it.
 
 When the first neanderthal baby with math skills came into this world she soon transformed the community into a new order with a pristine God, logic, in its center. 
 
