@@ -1,6 +1,6 @@
 [Everybody](https://www.elastic.co/) [is](https://fauna.com/blog/a-database-built-like-an-operating-system) [building](https://ravendb.net/) [databases](https://mldb.ai/). Even [I](https://github.com/kreeben/resin). Whenever I read details about a new database stack I rejoice because it becomes obvious to me those teams all face the same problems I do and they take similar decision paths as I do when we design our systems. To me it signals I'm on the right path. I usually find I diverge from their paths a bit and the difference in our choices aggregate and produce quite different results at the leaf nodes.
 
-The usual problem, where all of us database builders meet and also split, is the answer to the question, what data structure or design provide:
+The usual point where most database builders meet and also split, is at the question, what data structure or design provide:
 
 - a way to represent large amounts of data using a low memory footprint (like humans do)
 - a way for data to be represented on disk in a way that reading it is only insignificantly slower than reading from memory (like humans, the analogy being long-term memory (disk), short-term memory and intuition (RAM))
