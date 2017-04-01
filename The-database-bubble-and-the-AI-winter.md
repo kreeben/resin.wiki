@@ -3,7 +3,7 @@
 The usual point where most database builders meet and also split, is at the question, what data structure or design provide:
 
 - a way to represent large amounts of data using a low memory footprint (like humans do)
-- a way for data to be represented on disk in a way that reading it is only insignificantly slower than reading from memory (also like humans, the analogy being long-term memory (disk), short-term memory and intuition (RAM))
+- a way for data to be represented on disk so that reading it is only insignificantly slower than reading from memory (also like humans, the analogy being long-term memory (disk), short-term memory and intuition (RAM))
 - the facility to merge two datasets using little memory and few CPU cycles, while maintaining the promise * you made to the client (also simulating a process naturally intelligent humans perform quite easily, them being naturally intelligent from the fact they think about a problem space alot and have derived a natural sense of logic from doing so) 
 
 _*) The promise being made is usually to be ACID or to have eventual consistency or something in that area. You want to ensure to the client that the promise will be kept, because the client is a nervous wreck and does not trust you or anyone else. It wants proof. The proof you provide is documentation. At runtime, when you tell the client "ok, I got your data, it's been taken care of" that means you adhere to a paragraph in your documentation that states "when I say I got your data, it means I have done a flush to disk and released the file handle and confirmed the information is available in at least one more node", or similar._
