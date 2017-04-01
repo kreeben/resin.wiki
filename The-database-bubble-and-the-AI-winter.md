@@ -6,19 +6,21 @@ The usual point where most database builders meet and also split, is at the ques
 - a way for data to be represented on disk in a way that reading it is only insignificantly slower than reading from memory (like humans, the analogy being long-term memory (disk), short-term memory and intuition (RAM))
 - merging of two datasets using little memory and few CPU cycles, while maintaining the promise * you made to the client (also simulating a process naturally intelligent humans perform quite easily, them being naturally intelligent from the fact they think about a problem space alot and have derived a sense of logic from doing so) 
 
-*) The promise being made is usually to be ACID or to have eventual consistency or something in that area. You want to ensure to the client that the promise will be kept, because the client is a nervous wreck and does not trust you or anyone else. It wants proof. The proof you provide is documentation. At runtime, when you tell the client "ok, I got your data, it's been taken care of" that means you adhere to a paragraph in your documentation that states "when I say I got your data, it means I have done a flush to disk but not yet closed the file", or similar.
+_*) The promise being made is usually to be ACID or to have eventual consistency or something in that area. You want to ensure to the client that the promise will be kept, because the client is a nervous wreck and does not trust you or anyone else. It wants proof. The proof you provide is documentation. At runtime, when you tell the client "ok, I got your data, it's been taken care of" that means you adhere to a paragraph in your documentation that states "when I say I got your data, it means I have done a flush to disk but not yet closed the file", or similar._
 
 Why are we building databases? Is it enrich ourselves by exploiting the world's love for buzz words? To learn? Or is it because there is something wrong with today's database technology?
 
 All of the above is of course true. The bubble being: only those with a true mission will still be around tomorrow. Well, true mission and/or true customers. Having customers tend to make your technology a bit more sticky than having none of that.
 
-## The problem with Microsoft SQL Server, Oracle and Elastisearch
-While your data grows reads and writes take longer and longer time. The problem Microsoft SQL Server, Oracle, Elastisearch and everyone else eventually run into is, how do you archive away all that old data from the operational data but make it so that the archives are both small in size and queryable? If you master Hadoop, you solve it by adding it to the end of your data pipeline. Then you educate analysts on Map/Reduce. There's this problem though, being three people in the world master Hadoop and two of them work for Facebook.
+## The problem with SQL Server, Oracle and Elastisearch
+While your data grows, reads and writes take longer and longer time to finish. The problem SQL Server, Oracle, Elastisearch and everyone else eventually run into is, how do you archive away all that old data from the operational data but make it so that the archives are both small in size and queryable? If you master Hadoop, you solve it by adding it to the end of your data pipeline. Then you educate analysts on Map/Reduce. There's this problem though, being three people in the world master Hadoop and two of them work for Facebook.
 
 ## Buzz words or a true mission
 I want to build technology that give the power of Hadoop to those who do not master Hadoop. 
 
 Only time will tell if those are drunken words or a true mission. But one thing is for sure. I want that power and I'm not willing to learn Hadoop to gain it.
+
+Not that there is anything wrong with being a fan of Hadoop. Not saying that. I'm not a fan though. To me, solving a complex problem by offering the theoretical possibility of solving it is pretty close to not solving it at all.
 
 ## AI winter
 Everybody is also building AI, but no [giant](https://techcrunch.com/2016/03/15/google-ai-beats-go-world-champion-again-to-complete-historic-4-1-series-victory/) [leaps](https://en.wikipedia.org/wiki/Word2vec) towards smarter machines have been taken in a while. I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny but also completely laughable. What we're inventing, folks', is a new species.
