@@ -23,4 +23,6 @@ Ony time will tell if those are buzzy words or a true mission.
 ## AI winter
 Everybody is also building AI, but no [giant](https://techcrunch.com/2016/03/15/google-ai-beats-go-world-champion-again-to-complete-historic-4-1-series-victory/) [leaps](https://en.wikipedia.org/wiki/Word2vec) towards smarter machines have been taken in a while. I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny and also laughable. What we're inventing, folks', is a new species.
 
+My research is too weak for me to offer an alternative model of how I think General AI should be designed. Right now I just have a hunch. In time though. And one thing is obvious to me. 
+
 AI winter is already here.
