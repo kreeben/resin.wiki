@@ -4,9 +4,7 @@ Nature has shown us that individual growth is what makes a community thrive and 
 
 ## What's a vector?
 
-Instead of logic we care about how to make us, our cars, or our asses prettier, bulkier, browner, or whiter? 
-
-We should be thinking: how can I represent this as a problem in vector space?
+Instead of logic we care about how to make us, our cars, or our asses prettier, bulkier, browner, or whiter, when we should be thinking, how can I represent this as a problem in vector space?
 
 ## A game of two-sticks
 
