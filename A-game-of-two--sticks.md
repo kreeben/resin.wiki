@@ -12,11 +12,11 @@ We should be thinking: how can I represent this as a problem in vector space?
 
 Let me take you back to the time of neanderthals and even before the first neanderthal with a talent for math had been born.
 
-Well, that's proposterous, there were never a neanderthal with math-skills you might think to yourself but I find it much more believable that there were in fact a couple, with mean math-skills and the reason the people of today are not descendants of neanderthals is because they were hunted down and killed, by humans (who hated math).
+Well, that's proposterous, there were never a neanderthal with math-skills you might think to yourself but I find it much more believable that there were in fact a couple, with mean math-skills and the reason the people of today are not descendants of neanderthals is because they were hunted down and killed, by humans, not because they hated math but because they feared those who mastered it.
 
-When the first neanderthal baby with math skills came into this world she soon transformed the community into a new order with a new God, logic, in its center. 
+When the first neanderthal baby with math skills came into this world she soon transformed the community into a new order with a pristine God, logic, in its center. 
 
-The first new concept introduced would be numbers. Math-baby would play a game of two-sticks with her older brother, Illogical Jerry. Today he brings three sticks to the court yard.
+The first new concept introduced was numbers. Math-baby would play a game of two-sticks with her older brother, Illogical Jerry. Today he brings three sticks to the court yard.
 
 - "Why would you bring three sticks to a game of two-sticks?", Math-baby asks.
 - "Whats three?"
