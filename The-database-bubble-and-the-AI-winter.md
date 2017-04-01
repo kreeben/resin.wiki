@@ -15,7 +15,7 @@ All of the above is of course true. The bubble being: only those with a true mis
 ## The problem with SQL Server, Oracle and Elastisearch
 While your data grows, reads and writes take longer and longer time to finish. The problem SQL Server, Oracle, Elastisearch and everyone else eventually run into is, how do you archive away all that old data from the operational data but make it so that the archives are both small in size and queryable? If you master Hadoop, you solve it by adding it to the end of your data pipeline. Then you educate analysts on Map/Reduce. There's this problem though, being three people in the world master Hadoop and two of them work for Facebook.
 
-If you do not keep Hadoop expertise in your inventory then your analysts are getting a weaker and weaker by the day, as old data degrades into non-queryability, when they should be getting stronger as even faint signals amplifies with big data.
+If you do not keep Hadoop expertise in your inventory then your analysts are getting a weaker and weaker by the day, as old data degrades into non-queryability, when they should be getting stronger as even faint signals amplify with big data.
 
 ## Buzz words or a true mission
 I want to build technology that give the power of Hadoop to those who do not master Hadoop. 
