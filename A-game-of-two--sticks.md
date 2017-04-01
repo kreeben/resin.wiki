@@ -27,5 +27,5 @@ Math-baby draws a figure in sand that look like three branches. Then she puts do
 ## Vector space
 It's time to start education folks' about the concept of vector space. Disguise yourselves as humans and do so, I say, for they shall not fear you in this day and age. ;)
 
-It's not for them though as much as it is for you. If you cannot explain it you simply do not understand it, remember?
+It's not for them though as much as it is for you. If you cannot explain it you simply do not understand it, and how do you validate that you can explain it if you not try to transfer your knowledge, in a reduced but still trueholding state, to another person?
 
