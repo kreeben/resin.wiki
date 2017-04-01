@@ -12,12 +12,15 @@ Why are we building databases? Is it enrich ourselves by exploiting the world's 
 
 All of the above is of course true. The bubble being: only those with a true mission will still be around tomorrow. Well, true mission and/or true customers. Having customers tend to make your technology a bit more sticky than having none of that.
 
-The problem Microsoft SQL Server, Oracle, Elastisearch and everyone else eventually run into is: how the hell do I archive all this old data so that my database can be compressed down to a size that is manageable but in a format that makes achives queryable? If you master Hadoop, then solve it by adding that to the end of your data pipeline. Then educate analysts on Map/Reduce. There's this problem though, being three people in the world master Hadoop and two of them work for Facebook.
+## The problem with Microsoft SQL Server, Oracle and Elastisearch
+While your data grows reads and writes take longer and longer time. The problem Microsoft SQL Server, Oracle, Elastisearch and everyone else eventually run into is, how do you archive away all that old data from the operational data but make it so that the archives are both small in size and queryable? If you master Hadoop, then solve it by adding that to the end of your data pipeline. Then educate analysts on Map/Reduce. There's this problem though, being three people in the world master Hadoop and two of them work for Facebook.
 
+## Buzz words or a true mission
 I want to build technology that give the power of Hadoop to those who do not master Hadoop. 
 
 Ony time will tell if those are buzzy words or a true mission.
 
+## AI winter
 Everybody is also building AI, but no [giant](https://techcrunch.com/2016/03/15/google-ai-beats-go-world-champion-again-to-complete-historic-4-1-series-victory/) [leaps](https://en.wikipedia.org/wiki/Word2vec) towards smarter machines have been taken in a while. I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny and also laughable. What we're inventing, folks', is a new species.
 
-AI winter is here.
+AI winter is already here.
