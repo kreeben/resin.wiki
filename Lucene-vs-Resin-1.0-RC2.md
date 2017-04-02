@@ -1,4 +1,4 @@
-## Testing the indexing and querying performance of Lucene and Resin
+## Comparing the indexing and querying performance of Lucene with Resin's
 
 To demonstrate some of the strengths and uncover the current weaknesses of [Resin v1.0 RC2](https://github.com/kreeben/resin/releases/tag/v1.0rc2) I'm comparing its indexing and querying performance with the market leader on the .net platform, [Lucene.Net v3.0.3](https://lucenenet.apache.org/).
 
