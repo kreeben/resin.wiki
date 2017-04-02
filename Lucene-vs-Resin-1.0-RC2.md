@@ -21,15 +21,15 @@ Lucene 13:52:369 minutes (size: 972 MB)
 
 #### Querying 10M documents for "label:good bad~" -p 0 -s 30
 
-Resin 0.284 seconds  
+Resin 0.180 seconds  
 Lucene 0.319 seconds
 
 #### Querying 10M documents for "label:good~ label:bad* +description:leon~" -p 0 -s 30
 
-Resin 0.237 seconds  
+Resin 0.205 seconds  
 Lucene 0.280 seconds
 
-##### Conclusion 2: Slightly faster in most cases, compared to Lucene's already pretty good numbers.
+##### Conclusion 2: More than slightly faster this time around, compared to Lucene's already pretty good numbers. The reason for faster querying times in this version compared to Resin RC1 is a simpler file format for the index info file (*.ix) holding the document count for each field.
 
 ***
 
