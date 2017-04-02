@@ -45,7 +45,7 @@ Lucene 0.3320628 seconds
 Resin 0.2342924 seconds  
 Lucene 0.2928580 seconds
 
-##### Conclusion 3: Lucene's querying performance at version 3 is easily beaten.
+##### Conclusion 3: On par (sightly better even) than Lucene who's querying performance is already quite impressive.
 
 ***
 
