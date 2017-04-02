@@ -27,7 +27,7 @@ Not that there is anything wrong with being a fan of Hadoop. Not saying that. I'
 ## AI winter
 I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny but also completely laughable. What we're inventing, folks', is a new species.
 
-AI winter occur whenever we take a path that leads to a dead-end.
+AI winter occur whenever we take a path that leads to a dead-end. AI spring is when it occurs to us we need to double-back.
 
 Since Google and Facebook have trouble distinguishing fake facts from facts, we haven't even solved information retrieval. Maybe it's a buzzword already, if so forgive me, but that, people, is not strong AI. That's fake AI, ok? Fake! I would build such a strong AI. It would be beautiful, my AI. Shiny, a great AI.
 
