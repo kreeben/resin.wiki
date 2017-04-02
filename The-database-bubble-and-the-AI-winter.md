@@ -17,15 +17,11 @@ While your data grows, reads and writes take longer and longer time to finish. T
 
 If you do not keep Hadoop expertise in your inventory then your analysts are getting a weaker and weaker by the day, as old data degrades into non-queryability, when they should be getting stronger as even faint signals amplify with big data.
 
-## Buzz words or a true mission
-I want to build technology that give the power of Hadoop to those who do not master Hadoop. 
-
-Only time will tell if those are drunken words or a true mission. But one thing is for sure. I want that power and I'm not willing to learn Hadoop to gain it.
-
-Not that there is anything wrong with being a fan of Hadoop. Not saying that. I'm not a fan though. To me, solving a complex problem by offering only the theoretical possibility of solving it is pretty close to not solving it at all. I want this shit solved Microsoft-style but I also need to be in-charge of things at their lowest level.
+## I want to build technology that give the power of Hadoop to those who do not master Hadoop
+Only time will tell if those are drunken words or a true mission. But one thing is for sure. I want that power and I'm not willing to learn Hadoop to gain it. To me, solving a complex problem by offering only the theoretical possibility of solving it is pretty close to not solving it at all. I want this shit solved Microsoft-style but I also need to be in-charge of things at their lowest level.
 
 ## AI winter
-I will not talk about how mindless the AI buzzword has become, so many have done so already. But it is mindless and the leader of mindlessness is OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny but also completely laughable. What we're inventing, folks', is a new species.
+The AI buzzword has become a bit mindless, the leader of mindlessness being OpenAI. How many biologists and medically trained people [work at OpenAI](https://openai.com/jobs/)? Yet they think they can invent General AI. I find that funny but also completely laughable. What we're inventing, folks', is a new species. What, they're not inventing General AI? Are they just crunching numbers then, like the rest of us? What's so special about that?
 
 AI winter occur whenever we take a path that leads to a dead-end. AI spring is when it occurs to us we need to double-back.
 
