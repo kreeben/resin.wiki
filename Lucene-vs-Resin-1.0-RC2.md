@@ -15,7 +15,7 @@ While indexing I read from one disk and wrote to another.
 Resin 05:37:850 minutes (size: 1360 MB)  
 Lucene 13:52:369 minutes (size: 972 MB)
 
-##### Conclusion 1: Resin achieves good indexing performance through careful memory and threading management. That's more than twice as fast as the market leader.
+##### Conclusion 1: Resin achieves good indexing performance through careful memory and threading management. That's more than twice as fast as the market leader. All that time should probably be spent compressing the data. In the next release, RC3, the index size on disk must be lower than Lucene's. Not at all sure how that will be achieved, yet.
 
 ***
 
@@ -29,7 +29,7 @@ Lucene 0.319 seconds
 Resin 0.237 seconds  
 Lucene 0.280 seconds
 
-##### Conclusion 3: Slightly faster in most cases, compared to Lucene's already pretty good numbers.
+##### Conclusion 2: Slightly faster in most cases, compared to Lucene's already pretty good numbers.
 
 ***
 
