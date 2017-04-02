@@ -1,6 +1,6 @@
 ## Comparing the indexing and querying performance of Lucene with Resin's
 
-To demonstrate some of the strengths and uncover the current weaknesses of [Resin v1.0 RC2](https://github.com/kreeben/resin/releases/tag/v1.0rc2) I'm comparing its indexing and querying performance with the market leader on the .net platform, [Lucene.Net v3.0.3](https://lucenenet.apache.org/).
+To demonstrate some of the strengths of [Resin v1.0 RC2](https://github.com/kreeben/resin/releases/tag/v1.0rc2) I'm comparing its indexing and querying performance with the market leader on the .net platform, [Lucene.Net v3.0.3](https://lucenenet.apache.org/).
 
 As test data I have used an English Wikimedia JSON dump. I measured the indexing time when creating an index of 10M documents. I store and analyze all fields except the "id" field which is only stored.
 
