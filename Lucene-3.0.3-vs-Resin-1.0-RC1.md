@@ -8,7 +8,7 @@ As test machine #1 I have used a twelve year old dual core Intel machine with SS
 
 As test machine #2 I have used a Dell Precision 5510 iCore7 machine with SSD and 16 GB RAM.
 
-On machine #1 I read from one disk and wrote to another.
+On machine #1 and while indexing I read from one disk and wrote to another.
 
 ***
 
