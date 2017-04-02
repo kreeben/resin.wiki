@@ -1,0 +1,68 @@
+## Testing the indexing and querying performance of Lucene and Resin
+
+To demonstrate some of the strengths and uncover the current weaknesses of [Resin v1.0 RC2](https://github.com/kreeben/resin/releases/tag/v1.0rc2) I'm comparing its indexing and querying performance with the market leader on the .net platform, [Lucene.Net v3.0.3](https://lucenenet.apache.org/).
+
+As test data I have used an English Wikimedia JSON dump. I measured the indexing time when creating an index of 10M documents. I store and analyze all fields except the "id" field which is only stored.
+
+As test machine I have used a twelve year old dual core Intel machine with SSDs and 8GB RAM. 
+
+While indexing I read from one disk and wrote to another.
+
+***
+
+#### Indexing results, 10M documents
+
+Resin 05:37:850 minutes (size: 1360 MB)  
+Lucene 13:52:369 minutes (size: 972 MB)
+
+##### Conclusion 1: Resin achieves good indexing performance through careful memory and threading management. That's more than twice as fast as the market leader.
+
+***
+
+#### Querying 10M documents for "label:good bad~" -p 0 -s 30
+
+Resin 0.284 seconds  
+Lucene 0.319 seconds
+
+#### Querying 10M documents for "label:good~ label:bad* +description:leon~" -p 0 -s 30
+
+Resin 0.237 seconds  
+Lucene 0.280 seconds
+
+##### Conclusion 3: Slightly faster in most cases, compared to Lucene's already pretty good numbers.
+
+***
+
+### How to reproduce this test
+
+1. Get [Resin](https://github.com/kreeben/resin) (includes Resin lib and CLI) from Github and build in Release mode.
+2. Get [Resin.Tools](https://github.com/kreeben/resin.tools) (includes Wikipedia JSON parsing and benchmarking tools) from Github and build in Release mode.
+3. Download a [Wikimedia JSON dump](https://www.wikidata.org/wiki/Wikidata:Database_download).
+4. Reduce the Wikimedia file so that it contains only the documents and fields that are to be indexed.
+
+In a command prompt:
+
+`cd [projects directory]\resin.tools\src\Resin.WikipediaJsonParser\bin\Release`  
+`rnw.exe [wikipedia data directory]\latest-all.json c:\temp\wikipedia.json 0 10000000`
+
+5. Create a Resin index
+
+`cd [projects directory]\resin\src\resin.cli\bin\release\`  
+`rn.exe write --file c:\temp\wikipedia.json --dir d:\resin\wikipedia --take 10000000`
+
+6. Create a Lucene index
+
+`cd [projects directory]\resin.tools\src\LuceneBenchmark\LuceneBenchmark\bin\Release`  
+`lbm.exe --write --file c:\temp\wikipedia.json --dir d:\lucene\wikipedia --take 10000000`
+
+7. Query a Resin index
+
+In a command prompt:
+
+`cd [projects directory]\resin\src\resin.cli\bin\release\`  
+`rn.exe query --dir d:\resin\wikipedia -q "label:universe" -p 0 -s 10`
+
+8. Query a Lucene index
+
+`cd [projects directory]\resin.tools\src\LuceneBenchmark\LuceneBenchmark\bin\Release`  
+`lbm.exe --query --dir d:\lucene\wikipedia -q "label:universe" -p 0 -s 10`
