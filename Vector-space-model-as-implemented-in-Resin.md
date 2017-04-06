@@ -1,1 +1,0 @@
-A description of how the vector space model has been implemented in Resin (coming soon).
