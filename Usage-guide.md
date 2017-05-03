@@ -1,4 +1,4 @@
-##Suppose you have a large amount of documents with this strucure:
+## Suppose you have a large amount of documents with this strucure:
 
 	{
 		"_id": "Q1",
@@ -13,7 +13,7 @@ A document is essentially a Dictionary<string, string>.
 
 What you want to achive is to be able to calculate the relevance of a document based on a query composed of one or more terms.
 
-##Add the documents to a Resin index
+## Add the documents to a Resin index
 
 	var docs = GetDocuments().Take(20*1000*1000);
 	var dir = @"C:\Users\Yourname\Resin\wikipedia";
@@ -22,38 +22,38 @@ What you want to achive is to be able to calculate the relevance of a document b
 		upsert .Commit();
 	}
 
-##Query the index
+## Query the index
 <a name="inproc" id="inproc"></a>
 
 	var searcher = new Searcher(dir);
 	var result = searcher.Search("description:matter or energy");
 
-####Prefix query
+#### Prefix query
 
 	var result = searcher.Search("label:univ*");
 
-####Fuzzy
+#### Fuzzy
 
 	var result = searcher.Search("label:univerze~");
 
-####Fuzzy phrase
+#### Fuzzy phrase
 
 	// Expands into ´+label:cosmic~ label:univerze~´
 	var result = searcher.Search("label:cosmic univerze~");
 
-####And
+#### And
 
 	var result = searcher.Search("label:universe +aliases:cosmos");
 
-####Or
+#### Or
 
 	var result = searcher.Search("label:universe aliases:cosmos");
 
-####Not
+#### Not
 
 	var result = searcher.Search("label:universe -aliases:cosmos");
 
-####Only a few at a time
+#### Only a few at a time
 	
 	var page = 0;
 	var size = 10;
@@ -61,12 +61,12 @@ What you want to achive is to be able to calculate the relevance of a document b
 	var totalNumberOfHits = result.Total;
 	var docs = result.Docs.ToList(); // Will contain a maximum of 10 docs
 
-####Only one
+#### Only one
 
 	var result = searcher.Search("_id:Q1", 0, 1);
 	var doc = result.Docs.First();
 
-##Text analysis
+## Text analysis
 <a name="analyze" id="analyze"></a>
 
 A document contains one or more fields. Fields have string names and they have string content.
