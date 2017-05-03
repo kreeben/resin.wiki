@@ -15,11 +15,11 @@ What you want to achive is to be able to calculate the relevance of a document b
 
 ##Add the documents to a Resin index
 
-	var docs = GetWikipediaAsJson().Take(2000*1000);
+	var docs = GetDocuments().Take(20*1000*1000);
 	var dir = @"C:\Users\Yourname\Resin\wikipedia";
-	using (var write = new WriteOperation(dir, new Analyzer(), docs))
+	using (var upsert = new DocumentUpsertOperation(dir, new Analyzer(), compression:true, primaryKey:"_id", docs))
 	{
-		write.Execute();
+		upsert .Commit();
 	}
 
 ##Query the index
