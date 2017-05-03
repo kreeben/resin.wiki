@@ -7,9 +7,9 @@
 		"aliases": "cosmos The Universe existence space outerspace"
 	}
 
-A document is essentially a Dictionary<string, string> with one mandatory key: "_id".
+A document is essentially a Dictionary<string, string>.
 
-(Fields with names that start with "_" (underscore) will not be [analyzed](#analyze).)
+(Fields with names that start with "_" (underscore) will not be [analyzed](#analyze). Don't analyze a primary key.)
 
 What you want to achive is to be able to calculate the relevance of a document based on a query composed of one or more terms.
 
@@ -27,25 +27,6 @@ What you want to achive is to be able to calculate the relevance of a document b
 
 	var searcher = new Searcher(dir);
 	var result = searcher.Search("description:matter or energy");
-
-<a name="jquery" id="jquery"></a>
-###JQuery (if you have [Sir](https://github.com/kreeben/sir) running on http://localhost:1234)
-
-	$("#searchbtn").click(function() {
-	
-	  var token = $("#query").val();
-	  var url = "http://localhost:1234/wikipedia/?callback=?";
-	  var q = "label:" + token;
-	  var params = {"query":q, "page":"0", "size":"20"};
-	  var result = $("#result");
-	  result.empty();
-	
-	  $.getJSON(url, params, function(data) {
-	    for(var i = 0;i < data.docs.length;i++){
-	      result.append( "<li>" + data.docs[i].label + "</li>");
-	    }
-	  });
-	});
 
 ####Prefix query
 
@@ -88,7 +69,7 @@ What you want to achive is to be able to calculate the relevance of a document b
 ##Text analysis
 <a name="analyze" id="analyze"></a>
 
-A document contains one or more fields. Fields have string names, such as the mandatory "_id" field and they have string content.
+A document contains one or more fields. Fields have string names and they have string content.
 
 Before Resin can index information contained within a set of documents it needs to analyze them and tokenize the content of each field into their smallest part, a term (i.e. a word plus a field).
 
