@@ -1,1 +1,0 @@
-A description of the various file formats used by Resin to store raw document field values, analyzed terms, postings and any other data needed to support your IScoringScheme of choice (coming soon).
