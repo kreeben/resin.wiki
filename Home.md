@@ -1,3 +1,3 @@
-Read about [indexing](https://github.com/kreeben/resin/wiki/Indexing-explained) and [querying](https://github.com/kreeben/resin/wiki/Querying-explained) in this wiki.
+Read about [indexing](https://github.com/kreeben/resin/wiki/Indexing-explained) and [querying](https://github.com/kreeben/resin/wiki/Querying-explained).
 
-To quickly dive in, read the [usage guide](https://github.com/kreeben/resin/wiki/Usage-guide).
+There's also a [usage guide](https://github.com/kreeben/resin/wiki/Usage-guide).
