@@ -12,7 +12,7 @@ Size of a document address: sizeof(long) + sizeof(int)
 ## Documents
 [index_version].doc
 
-Documents of variable length are stored along side and without delimiter. QuickLZ compression in fast mode is used by default, gzip by supplying the compression flag.
+Documents of variable length are stored along side and without delimiter. QuickLZ compression in fast mode, gzip by supplying the compression flag.
 
 One doc file per upsert session.
 
