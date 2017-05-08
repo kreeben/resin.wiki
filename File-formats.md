@@ -59,7 +59,7 @@ short Depth *
 int Weight (numOfChildren + numOfSiblings + 1)  
 PostingsAddress Address (only if EndOfWord, same size as a document address)  
 
-It’s a lot of information but needed to be able to scan the file from disk as if it was a left-child right-sibling search tree that exists in-memory.
+It’s a lot of information but needed to be able to scan the file from disk as if it was a left-child right-sibling search tree.
 
 The weight of a node is needed in order to determine how many nodes to skip once a scan has reached a dead end but need to move on to the next leg.
 
