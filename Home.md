@@ -2,4 +2,4 @@ Read about [indexing](https://github.com/kreeben/resin/wiki/Indexing-explained) 
 
 There's also a [usage guide](https://github.com/kreeben/resin/wiki/Usage-guide).
 
-[Here](https://medium.com/@edward.lager/file-formats-of-a-search-engine-2c7a2396f1eb) is a documentation of Resin's file format.
+[Here](https://github.com/kreeben/resin/wiki/File-formats) is a documentation of Resin's file format.
