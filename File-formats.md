@@ -67,5 +67,5 @@ The posting address found at each EndOfWord has a size and leads to a location i
 
 One trie file per document field per upsert session.
 
-### Size of a node: sizeof(char) + 3 * sizeof(byte) + sizeof(int) + sizeof(short) + SizeOfPostingsAddress()
+Size of a node: sizeof(char) + 3 * sizeof(byte) + sizeof(int) + sizeof(short) + SizeOfPostingsAddress()  
 Size of a end of word node: SizeOfNode() + SizeOfPostingsAddress()
