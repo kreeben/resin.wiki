@@ -52,12 +52,12 @@ At the heart (brain?) of each search engine, the search tree, here in the form o
 Each trie node, its char value and its meta-data is stored in the file.
 
 ### Meta-data
-bool EndOfWord
-bool HasChild
-bool HasSibling
-short Depth *
-int Weight (numOfChildren + numOfSiblings + 1)
-PostingsAddress Address (only if EndOfWord, same size as a document address)
+bool EndOfWord  
+bool HasChild  
+bool HasSibling  
+short Depth *  
+int Weight (numOfChildren + numOfSiblings + 1)  
+PostingsAddress Address (only if EndOfWord, same size as a document address)  
 
 It’s a lot of information but needed to be able to scan the file from disk as if it was a left-child right-sibling search tree that exists in-memory.
 
