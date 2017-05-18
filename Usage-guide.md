@@ -7,8 +7,6 @@
 		"aliases": "cosmos The Universe existence space outerspace"
 	}
 
-(Fields with names that start with "_" (underscore) will not be [analyzed](#analyze).
-
 ## Add the documents to a Resin index
 
 	var docs = GetDocuments().Take(20*1000*1000);
