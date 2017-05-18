@@ -1,4 +1,4 @@
-## [Term](https://github.com/kreeben/resin/blob/master/src/Resin/IO/Term.cs)
+## Term
 <a name="term" id="term"></a>
 
 A term is something that identifies a word and a field.
