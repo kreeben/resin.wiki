@@ -7,13 +7,13 @@ Here's a term:
 
 `title:rambo`
 
-## [QueryTerm](https://github.com/kreeben/resin/blob/master/src/Resin/Querying/QueryTerm.cs)
+## QueryTerm
 
-A query term is something that first of all identifies a term but also whether the results of the query should be concatenated, joined, intersected or unioned with the result of a parent or child query, i.e. whether the query is Fuzzy, Prefix, Exact and if it represents an And, Or or Not.
+A query term is something that first of all identifies a term but also whether the results of the query should be unioned or intersected with, or excluded from the result of a parent or child query, i.e. whether the query is Fuzzy, Prefix, Exact and if it represents an And, Or or Not.
 
-## [Query](https://github.com/kreeben/resin/blob/master/src/Resin/Querying/QueryContext.cs)
+## [QueryContext](https://github.com/kreeben/resin/blob/master/src/Resin/Querying/QueryContext.cs)
 
-A query is a tree of query terms.
+A query context is a tree of query terms.
 
 ## [QueryParser](https://github.com/kreeben/resin/blob/master/src/Resin/Querying/QueryParser.cs)
 
@@ -22,10 +22,6 @@ Creates a query tree from a string representation.
 This query will be parsed into one root query term ("title:first") and one child term ("title:blood"):
 
 `title:first blood`
-
-## Lexicon
-
-A set of all terms known to the system.
 
 ## [Posting](https://github.com/kreeben/resin/blob/master/src/Resin/IO/DocumentPosting.cs)
 <a name="posting" id="posting"></a>
