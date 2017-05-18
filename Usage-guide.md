@@ -7,11 +7,7 @@
 		"aliases": "cosmos The Universe existence space outerspace"
 	}
 
-A document is essentially a Dictionary<string, string>.
-
-(Fields with names that start with "_" (underscore) will not be [analyzed](#analyze). Don't analyze a primary key.)
-
-What you want to achive is to be able to calculate the relevance of a document based on a query composed of one or more terms.
+(Fields with names that start with "_" (underscore) will not be [analyzed](#analyze).
 
 ## Add the documents to a Resin index
 
