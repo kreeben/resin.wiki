@@ -11,3 +11,5 @@ So as to not become overloaded, since I wanted to build a search engine right aw
 where `a` and `b` represent two vectors of the same dimensional and `.` represents the [dot product](https://en.wikipedia.org/wiki/Dot_product).
 
 This formula gives us a number that represents how similar two vectors are, but what if you have many?
+
+TBC
